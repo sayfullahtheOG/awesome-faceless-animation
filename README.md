@@ -80,7 +80,7 @@ What the skills above are built on. Use them directly when you want full control
 ## Research and reference
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) ![stars](https://img.shields.io/github/stars/yt-dlp/yt-dlp?style=flat&label=%E2%98%85) - Downloads videos and their subtitles to study. Use what you have the right to use.
-- [scrollhound-mcp](https://github.com/DoddleSoft/scrollhound-mcp) - Lets Claude or ChatGPT read comments, transcripts and ad libraries across 11 platforms, with a link on every quote. Made by us.
+- [scrollhound-mcp](https://github.com/DoddleSoft/scrollhound-mcp) - Lets Claude or ChatGPT read comments, transcripts and ad libraries across 11 platforms, with a link on every quote.
 
 ## Skill collections
 
