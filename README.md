@@ -8,6 +8,7 @@ Kept by [@diaryofsaif](https://x.com/diaryofsaif), who is building [Simplytoon](
 
 ## Contents
 
+- [Find a niche](#find-a-niche)
 - [Video skills for coding agents](#video-skills-for-coding-agents)
 - [Study a video before you remake it](#study-a-video-before-you-remake-it)
 - [Films made entirely in code](#films-made-entirely-in-code)
@@ -18,6 +19,10 @@ Kept by [@diaryofsaif](https://x.com/diaryofsaif), who is building [Simplytoon](
 - [Research and reference](#research-and-reference)
 - [Skill collections](#skill-collections)
 - [Add a resource](#add-a-resource)
+
+## Find a niche
+
+- [faceless-niche-finder](https://github.com/sayfullahtheOG/faceless-niche-finder) ![stars](https://img.shields.io/github/stars/sayfullahtheOG/faceless-niche-finder?style=flat&label=%E2%98%85) - Finds a faceless YouTube niche worth starting, from real YouTube data: young channels pulling big views, the format they use, and your first ten videos. No API key.
 
 ## Video skills for coding agents
 
