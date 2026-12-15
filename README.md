@@ -75,6 +75,7 @@ What the skills above are built on. Use them directly when you want full control
 
 - [video-use](https://github.com/browser-use/video-use) ![stars](https://img.shields.io/github/stars/browser-use/video-use?style=flat&label=%E2%98%85) - Give a coding agent your raw clips and get back a finished edit.
 - [FFmpeg](https://github.com/FFmpeg/FFmpeg) ![stars](https://img.shields.io/github/stars/FFmpeg/FFmpeg?style=flat&label=%E2%98%85) - Cuts, joins, mixes and converts any video or sound. Almost every tool here uses it.
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) ![stars](https://img.shields.io/github/stars/CancelYourSaas/hookcut-mcp?style=flat&label=%E2%98%85) - An MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments.
 
 ## Voice and captions
 
